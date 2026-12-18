@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Zhiqi (Eli) Wang">
+  <meta name="description" content="Zhiqi (Eli) Wang - PhD student in Informatics at Penn State researching AI safety, alignment, and agent security: uncovering how AI systems fail and diverge from human intent, and how to mitigate it.">
+  <meta name="keywords" content="Zhiqi Wang, Eli Wang, AI Safety, AI Alignment, Agent Security, LLM Security, Prompt Injection, Instruction Hierarchy, Reward Hacking, Machine Learning Privacy, Penn State, Informatics">
+  <meta name="theme-color" content="#704148">
+
+  <!-- Open Graph / Social Media -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Zhiqi (Eli) Wang">
+  <meta property="og:description" content="PhD student at Penn State researching AI safety, alignment, and agent security.">
+  <meta property="og:image" content="images/pfp/default.jpg">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Zhiqi (Eli) Wang">
+  <meta name="twitter:description" content="PhD student at Penn State researching AI safety, alignment, and agent security.">
+
+  <title>Zhiqi (Eli) Wang</title>
+
+  <link rel="preload" href="fonts/LinBiolinum_R.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/LinBiolinum_RB.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" type="text/css" href="stylesheet.css">
+  <script>
+    // Applied before first paint so the page never flashes the wrong theme.
+    (function () {
+      var saved = localStorage.getItem('theme');
+      var dark = saved ? saved === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+      if (dark) document.documentElement.setAttribute('data-theme', 'dark');
+    })();
+  </script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Icon definitions -->
+  <svg class="icon-defs" aria-hidden="true" focusable="false">
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></symbol>
+    <symbol id="i-scholar" viewBox="0 0 24 24"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12.2V17c3.3 2.7 8.7 2.7 12 0v-4.8"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M16 13H8m8 4H8m2-8H8"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2m0 16v2M4.2 4.2l1.4 1.4m12.8 12.8 1.4 1.4M2 12h2m16 0h2M4.2 19.8l1.4-1.4M18.4 5.6l1.4-1.4"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></symbol>
+    <symbol id="i-arxiv" viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4.5v15l13-7.5z"/></symbol>
+    <symbol id="i-slides" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M12 17v4m-4 0h8"/></symbol>
+  </svg>
+
+  <!-- Section rail -->
+  <nav class="rail" id="rail" aria-label="Sections">
+    <ol></ol>
+  </nav>
+
+  <!-- Floating controls -->
+  <div class="toolbar" role="group" aria-label="Page controls">
+    <button type="button" id="theme-toggle" class="tool" aria-label="Switch to dark theme" title="Switch theme">
+      <svg class="ic ic-sun" aria-hidden="true"><use href="#i-sun"/></svg>
+      <svg class="ic ic-moon" aria-hidden="true"><use href="#i-moon"/></svg>
+    </button>
+    <a class="tool" href="images/cv.pdf" title="Download CV as PDF" aria-label="Download CV as PDF">
+      <svg class="ic" aria-hidden="true"><use href="#i-file"/></svg>
+    </a>
+  </div>
+
+  <div class="workspace">
+    <article class="sheet">
+      <!-- ===== Header ===== -->
+      <header class="cv-header">
+        <div class="cv-headline">
+          <h1 class="cv-name">Zhiqi <span class="nickname">(Eli)</span> Wang</h1>
+
+          <div class="cv-contact">
+            <ul class="contact-col">
+              <li>Ph.D. Student in Informatics</li>
+              <li>The Pennsylvania State University</li>
+              <li><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg>University Park, PA, United States</li>
+              <li>
+                <a href="https://github.com/ZhiqiEliWang"><svg class="ic" aria-hidden="true"><use href="#i-github"/></svg>github.com/ZhiqiEliWang</a>
+              </li>
+            </ul>
+            <ul class="contact-col contact-col--right">
+              <li>
+                <!-- Address is stored reversed and split, so it is never scrapeable from source. -->
+                <a id="email" href="#" data-l="gnaw.iqihz" data-r="ude.usp"><svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg><span class="email-text"><span class="mirrored">gnaw.iqihz</span><span class="at"></span><span class="mirrored">ude.usp</span></span></a>
+              </li>
+              <li><a href="https://scholar.google.com/citations?view_op=list_works&amp;hl=en&amp;user=L7ufKGUAAAAJ"><svg class="ic" aria-hidden="true"><use href="#i-scholar"/></svg>Google Scholar</a></li>
+              <li><a href="https://www.linkedin.com/in/zhiqi-wang-6841b4251/"><svg class="ic" aria-hidden="true"><use href="#i-linkedin"/></svg>LinkedIn</a></li>
+              <li><a href="images/cv.pdf"><svg class="ic" aria-hidden="true"><use href="#i-file"/></svg>Curriculum Vitae</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <figure class="portrait">
+          <img id="profile-img" src="images/pfp/default.jpg" alt="Profile photo of Zhiqi (Eli) Wang" width="118" height="118">
+          <figcaption id="profile-caption">&nbsp;</figcaption>
+        </figure>
+      </header>
+
+      <main id="main-content">
+
+        <!-- ===== About ===== -->
+        <details class="cv-section" id="about" data-title="About" open>
+          <summary><h2 class="section-title"><span>About</span></h2></summary>
+          <div class="section-body">
+            <div class="entry">
+              <p>
+                I am a second-year Ph.D. student in the College of Information Sciences and Technology at Penn State,
+                advised by Professor <a href="https://yuchenyang.org/">Yuchen Yang</a>. Previously, I received my
+                bachelor’s degree in Computer Science from Rensselaer Polytechnic Institute, where I was fortunate to be
+                mentored by <a href="https://leiyucs.github.io/">Lei Yu</a>.
+              </p>
+              <p>
+                My research focuses on the safety and security of AI systems. I aim to uncover previously unknown failure
+                modes, understand their underlying mechanisms, and develop principled approaches to mitigate them.
+              </p>
+              <p>
+                I am particularly interested in how AI systems learn to behave in ways that diverge from human intent,
+                whether by exploiting imperfections in their training objectives, learning unintended shortcuts, or
+                failing to preserve user instructions in complex environments.
+              </p>
+              <p class="note">I am seeking research internships for Summer 2027.</p>
+            </div>
+          </div>
+        </details>
+
+        <!-- ===== Research Interests ===== -->
+        <details class="cv-section" id="interests" data-title="Research Interests" open>
+          <summary><h2 class="section-title"><span>Research Interests</span></h2></summary>
+          <div class="section-body">
+            <div class="entry">
+              <ul class="bullets">
+                <li><strong>AI Safety and Alignment:</strong> Understanding how AI systems learn unintended behaviors,
+                  exploit imperfect reward signals, and generalize beyond their training environments.</li>
+                <li><strong>LLM and Agent Security:</strong> Investigating instruction hierarchy, indirect prompt injection,
+                  context management, and vulnerabilities in LLM inference systems.</li>
+                <li><strong>Machine Learning Privacy:</strong> Auditing membership privacy and understanding its relationship
+                  with memorization and training dynamics.</li>
+              </ul>
+            </div>
+          </div>
+        </details>
+
+        <!-- ===== News ===== -->
+        <details class="cv-section" id="news" data-title="News" open>
+          <summary><h2 class="section-title"><span>News</span></h2></summary>
+          <div class="section-body">
+            <ul class="dated-list">
+              <li class="entry entry-dated">
+                <span class="gutter">12/2026</span>
+                <span>Our paper ScamBridge was accepted to USENIX Security 2027.</span>
+              </li>
+              <li class="entry entry-dated">
+                <span class="gutter">09/2026</span>
+                <span>Our paper on <a href="https://arxiv.org/abs/2610.08678">secure speculative decoding</a> was accepted to IEEE S&amp;P 2027.</span>
+              </li>
+              <li class="entry entry-dated">
+                <span class="gutter">08/2026</span>
+                <span>We released <a href="https://zhiqieliwang.github.io/compaction-integrity/">Lost in Context Compaction</a>, investigating how LLM systems forget user constraints.</span>
+              </li>
+              <li class="entry entry-dated">
+                <span class="gutter">07/2026</span>
+                <span>Received the USENIX Student Grant and the <a href="https://www.usenix.org/conference/grepsecvii">GREPSEC VII</a> Travel Award.</span>
+              </li>
+              <li class="entry entry-dated">
+                <span class="gutter">10/2025</span>
+                <span>Received the ACM CCS 2025 Young Scholars Development Program travel grant.</span>
+              </li>
+              <li class="entry entry-dated">
+                <span class="gutter">08/2025</span>
+                <span>My first paper was accepted to ACM CCS 2025.</span>
+              </li>
+            </ul>
+          </div>
+        </details>
+
+        <!-- ===== Publications ===== -->
+        <details class="cv-section" id="publications" data-title="Publications" open>
+          <summary><h2 class="section-title"><span>Publications</span></h2></summary>
+          <div class="section-body">
+            <h3 class="subhead">Peer-reviewed Conference Papers</h3>
+
+            <div class="pub">
+              <div class="pub-row">
+                <span class="gutter">2027</span>
+                <span class="pub-body">
+                  <span class="pub-title">ScamBridge: Bridging Language Models and Humans in Scam Detection through Psychological Techniques</span>
+                  <span class="pub-authors"><strong>Zhiqi Wang</strong>, <a class="quiet-link" href="https://yichics.github.io/">Yichi Zhang</a>, Xiaozhi Yang, Dongwon Lee, Yuchen Yang</span>
+                  <span class="pub-venue">To appear in the Proceedings of the USENIX Security Symposium (USENIX), 2027</span>
+                </span>
+                <span class="pub-icons">
+                  <a class="pub-icon" href="https://arxiv.org/abs/2612.26774" aria-label="arXiv"><svg class="ic" aria-hidden="true"><use href="#i-arxiv"/></svg></a>
+                  <a class="pub-icon" href="https://arxiv.org/pdf/2612.26774" aria-label="PDF"><svg class="ic" aria-hidden="true"><use href="#i-file"/></svg></a>
+                  <a class="pub-icon" href="https://github.com/ZhiqiEliWang/scambridge" aria-label="Code"><svg class="ic" aria-hidden="true"><use href="#i-github"/></svg></a>
+                </span>
+              </div>
+            </div>
+
+            <div class="pub">
+              <div class="pub-row">
+                <span class="gutter">2027</span>
+                <span class="pub-body">
+                  <span class="pub-title">Secure Speculative Decoding for Large Language Models</span>
+                  <span class="pub-authors"><a class="quiet-link" href="https://yichics.github.io/">Yichi Zhang</a>, <strong>Zhiqi Wang</strong>, Neil Gong, Yuchen Yang</span>
+                  <span class="pub-venue">In the Proceedings of the 48th IEEE Symposium on Security and Privacy (IEEE S&amp;P), 2027</span>
+                </span>
+                <span class="pub-icons">
+                  <a class="pub-icon" href="https://arxiv.org/abs/2610.08678" aria-label="arXiv"><svg class="ic" aria-hidden="true"><use href="#i-arxiv"/></svg></a>
+                  <a class="pub-icon" href="https://github.com/YichiCS/Secure-Speculative-Decoding" aria-label="Code"><svg class="ic" aria-hidden="true"><use href="#i-github"/></svg></a>
+                </span>
+              </div>
+            </div>
+
+            <div class="pub">
+              <div class="pub-row">
+                <span class="gutter">2026</span>
+                <span class="pub-body">
+                  <span class="pub-title">HijackKV: New Threat in Position-Independent KV Cache Reuse</span>
+                  <span class="pub-authors"><a class="quiet-link" href="https://yichics.github.io/">Yichi Zhang</a>, <strong>Zhiqi Wang</strong>, Huan Zhang, Yuchen Yang</span>
+                  <span class="pub-venue">In the Proceedings of the USENIX Security Symposium (USENIX), 2026</span>
+                </span>
+                <span class="pub-icons">
+                  <a class="pub-icon" href="https://www.usenix.org/conference/usenixsecurity26/presentation/zhang-yichi" aria-label="USENIX page"><svg class="ic" aria-hidden="true"><use href="#i-globe"/></svg></a>
+                </span>
+              </div>
+            </div>
+
+            <div class="pub">
+              <div class="pub-row">
+                <span class="gutter">2025</span>
+                <span class="pub-body">
+                  <span class="pub-title">Membership Inference Attacks as Privacy Tools: Reliability, Disparity and Ensemble</span>
+                  <span class="pub-authors"><strong>Zhiqi Wang</strong>, Chengyu Zhang, Yuetian Chen, Nathalie Baracaldo, Swanand Kadhe, Lei Yu</span>
+                  <span class="pub-venue">In the Proceedings of the ACM Conference on Computer and Communications Security (CCS), 2025</span>
+                  <span class="pub-badges">
+                    <img src="images/ae_evaluated.webp" alt="ACM Artifacts Evaluated badge" height="26">
+                    <img src="images/ae_available.webp" alt="ACM Artifacts Available badge" height="26">
+                  </span>
+                </span>
+                <span class="pub-icons">
+                  <a class="pub-icon" href="https://doi.org/10.1145/3719027.3744818" aria-label="DOI"><svg class="ic" aria-hidden="true"><use href="#i-link"/></svg></a>
+                  <a class="pub-icon" href="https://arxiv.org/abs/2506.13972" aria-label="arXiv"><svg class="ic" aria-hidden="true"><use href="#i-arxiv"/></svg></a>
+                  <a class="pub-icon" href="https://github.com/RPI-DSPlab/mia-disparity" aria-label="Code"><svg class="ic" aria-hidden="true"><use href="#i-github"/></svg></a>
+                </span>
+              </div>
+            </div>
+
+            <h3 class="subhead">Peer-reviewed Workshop Papers</h3>
+
+            <div class="pub">
+              <div class="pub-row">
+                <span class="gutter">2027</span>
+                <span class="pub-body">
+                  <span class="pub-title">When Refusal Looks Unchanged: Diagnosing Quantization in LLMs</span>
+                  <span class="pub-authors">Deekshith Reddy Bhoomireddy, Rishit Rai, <strong>Zhiqi Wang</strong>, <a class="quiet-link" href="https://yichics.github.io/">Yichi Zhang</a>, Yuchen Yang</span>
+                  <span class="pub-venue">To appear at the AAAI 2027 Workshop on LLM Agents Under Threat in Cyberspace (LAUT), 2027</span>
+                </span>
+              </div>
+            </div>
+
+            <h3 class="subhead">Preprints and Manuscripts</h3>
+
+            <div class="pub">
+              <div class="pub-row">
+                <span class="gutter">2026</span>
+                <span class="pub-body">
+                  <span class="pub-title">Lost in Context Compaction: When LLM Systems Drop Side Constraints</span>
+                  <span class="pub-authors"><strong>Zhiqi Wang</strong>, <a class="quiet-link" href="https://yichics.github.io/">Yichi Zhang</a>, Dongwon Lee, Nathalie Baracaldo, Yuchen Yang</span>
+                  <span class="pub-venue">In Submission</span>
+                </span>
+                <span class="pub-icons">
+                  <a class="pub-icon" href="https://arxiv.org/abs/2608.11242" aria-label="arXiv"><svg class="ic" aria-hidden="true"><use href="#i-arxiv"/></svg></a>
+                  <a class="pub-icon" href="https://arxiv.org/pdf/2608.11242" aria-label="PDF"><svg class="ic" aria-hidden="true"><use href="#i-file"/></svg></a>
+                  <a class="pub-icon" href="https://zhiqieliwang.github.io/compaction-integrity/" aria-label="Page"><svg class="ic" aria-hidden="true"><use href="#i-globe"/></svg></a>
+                </span>
+              </div>
+            </div>
+
+            <div class="pub">
+              <div class="pub-row">
+                <span class="gutter">2025</span>
+                <span class="pub-body">
+                  <span class="pub-title">Evaluating the Dynamics of Membership Privacy in Deep Learning</span>
+                  <span class="pub-authors">Yuetian Chen, <strong>Zhiqi Wang</strong>, Nathalie Baracaldo, Swanand Ravindra Kadhe, Lei Yu</span>
+                  <span class="pub-venue">arXiv preprint</span>
+                </span>
+                <span class="pub-icons">
+                  <a class="pub-icon" href="https://arxiv.org/abs/2507.23291" aria-label="arXiv"><svg class="ic" aria-hidden="true"><use href="#i-arxiv"/></svg></a>
+                  <a class="pub-icon" href="https://arxiv.org/pdf/2507.23291" aria-label="PDF"><svg class="ic" aria-hidden="true"><use href="#i-file"/></svg></a>
+                </span>
+              </div>
+            </div>
+          </div>
+        </details>
+
+        <!-- ===== Presentation Slides ===== -->
+        <details class="cv-section" id="slides" data-title="Presentation Slides" open>
+          <summary><h2 class="section-title"><span>Presentation Slides</span></h2></summary>
+          <div class="section-body">
+            <div class="pub">
+              <div class="pub-row">
+                <span class="gutter">11/2026</span>
+                <span class="pub-body">
+                  <span class="pub-title">An Introduction to Instruction Hierarchy</span>
+                  <span class="pub-venue">Course presentation, Penn State</span>
+                </span>
+                <span class="pub-icons">
+                  <a class="pub-icon" href="slides/instruction-hierarchy/" aria-label="Slides"><svg class="ic" aria-hidden="true"><use href="#i-slides"/></svg></a>
+                </span>
+              </div>
+            </div>
+          </div>
+        </details>
+
+        <!-- ===== Misc ===== -->
+        <details class="cv-section cv-section--misc" id="misc" data-title="Misc" open>
+          <summary><h2 class="section-title"><span>Misc</span></h2></summary>
+          <div class="section-body">
+            <div class="entry">
+              <div class="media-grid">
+                <figure class="media">
+                  <div class="embed" data-src="https://www.youtube-nocookie.com/embed/videoseries?list=PLOXVrGjzaoE1uJZH9BMo42mjc3r2Wun3g" data-label="Badminton playlist">
+                    <button type="button" class="embed-play">
+                      <svg class="ic" aria-hidden="true"><use href="#i-play"/></svg>
+                      <span>Play</span>
+                    </button>
+                  </div>
+                  <figcaption>My favorite sport: Badminton</figcaption>
+                </figure>
+                <figure class="media">
+                  <div class="embed" data-src="https://www.youtube-nocookie.com/embed/videoseries?list=PLOXVrGjzaoE1oIaZAboRPANqyOMfMJwcC" data-label="Coding playlist">
+                    <button type="button" class="embed-play">
+                      <svg class="ic" aria-hidden="true"><use href="#i-play"/></svg>
+                      <span>Play</span>
+                    </button>
+                  </div>
+                  <figcaption>And this is what I listen to while coding.</figcaption>
+                </figure>
+              </div>
+            </div>
+          </div>
+        </details>
+      </main>
+
+      <footer class="sheet-footer">
+        <div class="visitor-map" aria-label="Visitor map">
+          <script type="text/javascript" id="mapmyvisitors" src="https://mapmyvisitors.com/map.js?cl=f4f1ea&w=a&t=tt&d=qdzGjuvEyfA1ZUbyw2A5IFBSNJD4a7mPQlFQ_G8vZkc&co=704148&cmo=b08b90&cmn=17161a&ct=f4f1ea"></script>
+        </div>
+        <p class="last-updated">Last updated in December 2026</p>
+      </footer>
+    </article>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
